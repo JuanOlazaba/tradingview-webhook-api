@@ -1,0 +1,13 @@
+[01]   El paquete grande no siempre es el más barato.
+[02] // 01 · el problema  Marta va con prisa por el súper. Y coge lo que parece más barato.
+[03] // 01 · el problema  Mira la etiqueta: la grande tiene el importe más alto. Y Marta piensa: ¿para qué más?
+[04] // 02 · la idea  Pero ojo: el importe total no te dice cuánto pagas por cada unidad.
+[05] // 02 · la idea  Cambia la cantidad del envase... y cambia lo que pagas por cada kilo o litro.
+[06] // 03 · el giro  Spoiler: el grande puede salir más caro por kilo. A veces el pack engaña.
+[07] // 03 · el giro  Compara por unidad y la historia cambia. A veces el pequeño gana.
+[08] // 04 · el error caro  ¿Y sabes qué? El error no es comprar el grande. Es no comparar.
+[09] // 04 · qué hacer hoy  Busca en la estantería el precio por kilo o litro. Suele estar en la etiqueta, en letra pequeña.
+[10] // 04 · qué hacer hoy  Mismo producto, misma medida. Así comparas de verdad. Y sin prisa.
+[11] // 04 · qué hacer hoy  Ojo: un pack grande puede interesarte si lo vas a usar. Si no, sobra.
+[12] // 05 · tu turno  ¿Qué miras primero al comparar dos productos? A, el importe total. B, el precio por kilo o litro. C, la marca.
+[13]   Esto ha sido Finroots. El dinero, desde la raíz.

@@ -1,0 +1,297 @@
+{
+ "number": 36,
+ "format": "error_caro",
+ "slug": "precio-por-unidad-no-por-etiqueta",
+ "title": "¿Qué precio miras al comparar dos productos?",
+ "topic": "Comparar precios por el importe total y no por unidad",
+ "core_idea": "Fijarse solo en el importe de la etiqueta grande puede hacer pagar más por unidad. Comparar por kilo o litro muestra cuál es realmente más barato. Sin cifras ni porcentajes.",
+ "series": "Finanzas en 1 minuto",
+ "characters": [
+  "Marta"
+ ],
+ "keywords": [
+  "unidad",
+  "kilo",
+  "litro",
+  "etiqueta",
+  "barato",
+  "total"
+ ],
+ "scenes": [
+  {
+   "type": "display",
+   "chapter": "",
+   "sfx": "hit",
+   "voice": "El paquete grande no siempre es el más barato.",
+   "params": {
+    "lines": [
+     {
+      "text": "EL GRANDE",
+      "color": "co",
+      "at": 0.2
+     },
+     {
+      "text": "NO SIEMPRE",
+      "at": 1.2
+     },
+     {
+      "text": "ES EL BARATO",
+      "color": "bl",
+      "at": 2.2
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "cards",
+   "chapter": "// 01 · el problema",
+   "sfx": "deal",
+   "voice": "Marta va con prisa por el súper. Y coge lo que parece más barato.",
+   "params": {
+    "cards": [
+     {
+      "label": "Paquete grande",
+      "icon": "bag",
+      "lit": true
+     },
+     {
+      "label": "Paquete pequeño",
+      "icon": "bag"
+     }
+    ],
+    "question": "¿Cuál sale mejor?",
+    "question_at": 2.5
+   }
+  },
+  {
+   "type": "coins",
+   "chapter": "// 01 · el problema",
+   "sfx": "coins",
+   "voice": "Mira la etiqueta: la grande tiene el importe más alto. Y Marta piensa: ¿para qué más?",
+   "params": {
+    "towers": [
+     {
+      "label": "Etiqueta grande",
+      "coins": 9,
+      "color": "co"
+     },
+     {
+      "label": "Etiqueta pequeña",
+      "coins": 5
+     }
+    ],
+    "note": "Torres de monedas solo ilustrativas: no son cifras reales"
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 02 · la idea",
+   "sfx": "rise",
+   "voice": "Pero ojo: el importe total no te dice cuánto pagas por cada unidad.",
+   "params": {
+    "lines": [
+     {
+      "text": "IMPORTE",
+      "at": 0.2
+     },
+     {
+      "text": "NO ES",
+      "at": 1.2
+     },
+     {
+      "text": "PRECIO POR UNIDAD",
+      "color": "co",
+      "at": 2.2
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "levers",
+   "chapter": "// 02 · la idea",
+   "sfx": "tick",
+   "voice": "Cambia la cantidad del envase... y cambia lo que pagas por cada kilo o litro.",
+   "params": {
+    "title": "Qué se mueve",
+    "levers": [
+     {
+      "label": "Tamaño del envase",
+      "sub": "más producto",
+      "from": 20,
+      "to": 80
+     },
+     {
+      "label": "Importe total",
+      "sub": "etiqueta",
+      "from": 30,
+      "to": 70
+     }
+    ],
+    "note": "Concepto ilustrativo, sin valores"
+   }
+  },
+  {
+   "type": "cards",
+   "chapter": "// 03 · el giro",
+   "sfx": "pop",
+   "voice": "Spoiler: el grande puede salir más caro por kilo. A veces el pack engaña.",
+   "params": {
+    "cards": [
+     {
+      "label": "Pack grande",
+      "icon": "bag"
+     },
+     {
+      "label": "Precio por kilo",
+      "icon": "scale",
+      "lit": true
+     },
+     {
+      "label": "Pack pequeño",
+      "icon": "bag"
+     }
+    ],
+    "question": "¿Quién gana?",
+    "question_at": 2.5
+   }
+  },
+  {
+   "type": "coins",
+   "chapter": "// 03 · el giro",
+   "sfx": "coins",
+   "voice": "Compara por unidad y la historia cambia. A veces el pequeño gana.",
+   "params": {
+    "towers": [
+     {
+      "label": "Grande, por kilo",
+      "coins": 8,
+      "color": "co"
+     },
+     {
+      "label": "Pequeño, por kilo",
+      "coins": 6,
+      "color": "bl"
+     }
+    ],
+    "note": "Ejemplo ilustrativo sin importes: solo altura relativa, no son cifras"
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 04 · el error caro",
+   "sfx": "hit2",
+   "voice": "¿Y sabes qué? El error no es comprar el grande. Es no comparar.",
+   "params": {
+    "lines": [
+     {
+      "text": "EL ERROR",
+      "at": 0.2
+     },
+     {
+      "text": "NO ES COMPRAR",
+      "at": 1.2
+     },
+     {
+      "text": "ES NO COMPARAR",
+      "color": "co",
+      "at": 2.4
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "levers",
+   "chapter": "// 04 · qué hacer hoy",
+   "sfx": "tick",
+   "voice": "Busca en la estantería el precio por kilo o litro. Suele estar en la etiqueta, en letra pequeña.",
+   "params": {
+    "title": "Mira primero",
+    "levers": [
+     {
+      "label": "Precio por kilo o litro",
+      "sub": "para comparar",
+      "from": 10,
+      "to": 90
+     },
+     {
+      "label": "Importe total",
+      "sub": "solo orientativo",
+      "from": 70,
+      "to": 30
+     }
+    ],
+    "note": "Concepto ilustrativo, sin valores"
+   }
+  },
+  {
+   "type": "cards",
+   "chapter": "// 04 · qué hacer hoy",
+   "sfx": "ding",
+   "voice": "Mismo producto, misma medida. Así comparas de verdad. Y sin prisa.",
+   "params": {
+    "cards": [
+     {
+      "label": "Misma unidad",
+      "icon": "scale",
+      "lit": true
+     },
+     {
+      "label": "Sin prisa",
+      "icon": "clock"
+     }
+    ]
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 04 · qué hacer hoy",
+   "sfx": "rise",
+   "voice": "Ojo: un pack grande puede interesarte si lo vas a usar. Si no, sobra.",
+   "params": {
+    "lines": [
+     {
+      "text": "COMPARA",
+      "color": "co",
+      "at": 0.2
+     },
+     {
+      "text": "ANTES",
+      "at": 1.2
+     },
+     {
+      "text": "DE COGER",
+      "color": "bl",
+      "at": 2.2
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "options",
+   "chapter": "// 05 · tu turno",
+   "sfx": "ding",
+   "voice": "¿Qué miras primero al comparar dos productos? A, el importe total. B, el precio por kilo o litro. C, la marca.",
+   "params": {
+    "options": [
+     "El importe total",
+     "El precio por kilo o litro",
+     "La marca"
+    ],
+    "disclaimer": "Contenido educativo. No es asesoramiento financiero ni recomendación de inversión. Invertir conlleva riesgos. Cifras ilustrativas. Vídeo creado con ayuda de IA."
+   }
+  },
+  {
+   "type": "logo",
+   "chapter": "",
+   "sfx": "cling",
+   "voice": "Esto ha sido Finroots. El dinero, desde la raíz.",
+   "params": {
+    "next": "¿Por qué una oferta 2x1 no siempre es lo que parece?"
+   }
+  }
+ ]
+}

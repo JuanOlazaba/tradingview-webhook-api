@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-11-27 23:45 UTC · se regenera en cada reunión_
+_Actualizado: 2026-11-28 22:20 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -14,13 +14,14 @@ _Actualizado: 2026-11-27 23:45 UTC · se regenera en cada reunión_
 - **Incidencia en el episodio 34** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/28) · pedido por Operaciones el 2026-11-25 23:48 UTC
 
 ## Estado
-- Episodios: 35 · en colchón (listos): 0
+- Episodios: 36 · en colchón (listos): 0
 - TikTok: 3 seguidores · 7 me gusta · 3 vídeos
-- Coste de IA: hoy 0.33 $ · este mes 14.68 $ de 20 $ · total 14.68 $
+- Coste de IA: hoy 0.12 $ · este mes 14.80 $ de 20 $ · total 14.80 $
 
 ## Episodios
 | # | Título | Estado |
 |---|---|---|
+| 36 | [¿Qué precio miras al comparar dos productos?](episodes/ep036/script.txt) | en tus borradores de TikTok |
 | 35 | [¿Cómo gana dinero una app que es gratis?](episodes/ep035/script.txt) | en tus borradores de TikTok |
 | 34 | [¿Qué hace frágil una compra a crédito?](episodes/ep034/script.txt) | en tus borradores de TikTok |
 | 33 | [¿Un producto rebajado siempre es un ahorro? Ilustrativo](episodes/ep033/script.txt) | en tus borradores de TikTok |
@@ -35,9 +36,9 @@ _Actualizado: 2026-11-27 23:45 UTC · se regenera en cada reunión_
 | 24 | [Un café de 2 € suma 504 € al año. Ilustrativo.](episodes/ep024/script.txt) | en tus borradores de TikTok |
 | 23 | [¿Una comisión del 1 % te quita 10.785 €? Ilustrativo.](episodes/ep023/script.txt) | en tus borradores de TikTok |
 | 22 | [Para no pagar envío, añadiste algo. Te salió más caro.](episodes/ep022/script.txt) | en tus borradores de TikTok |
-| 21 | [Tras una gran subida, ¿ya es tarde para entrar?](episodes/ep021/script.txt) | en tus borradores de TikTok |
 
 ## Últimas reuniones
+- [2026-11-28-ep036](minutes/2026-11-28-ep036.md)
 - [2026-11-28-ep035](minutes/2026-11-28-ep035.md)
 - [2026-11-27-ep035-estudio](minutes/2026-11-27-ep035-estudio.md)
 - [2026-11-27-ep034](minutes/2026-11-27-ep034.md)
@@ -49,9 +50,9 @@ _Actualizado: 2026-11-27 23:45 UTC · se regenera en cada reunión_
 - [2026-11-24-ep032](minutes/2026-11-24-ep032.md)
 - [2026-11-23-ep032-estudio](minutes/2026-11-23-ep032-estudio.md)
 - [2026-11-23-ep031](minutes/2026-11-23-ep031.md)
-- [2026-11-23-2142-mejora-monetizacion](minutes/2026-11-23-2142-mejora-monetizacion.md)
 
 ## Actividad reciente
+- `2026-11-28 22:20 UTC` **publicación** — Ep. 36: ¿Qué precio miras al comparar dos productos? · estado: sent_to_inbox
 - `2026-11-27 23:45 UTC` **publicación** — Ep. 35: ¿Cómo gana dinero una app que es gratis? · estado: sent_to_inbox
 - `2026-11-27 19:05 UTC` **episodio** — Ep. 35 escrito y aprobado por Compliance: ¿Cómo gana dinero una app que es gratis?
 - `2026-11-27 19:04 UTC` **reunión** — Finanzas y costes: Publicados 3 vídeos con 3 seguidores y 341 vistas en total (media de unas 114). Muestra insuficiente para conclusiones y sin datos reales de coste, así que no hay previsión de ingresos ni gasto nuevo.
@@ -71,7 +72,6 @@ _Actualizado: 2026-11-27 23:45 UTC · se regenera en cada reunión_
 - `2026-11-25 19:28 UTC` **acción** — decisión: Catálogo de objetos sin cambios hasta 10 vídeos con datos completos. Rotación de al menos 3 tipos distintos entre episodios consecutivos, y no repetir display como cierre fuerte siempre. Cada ficha registra tipo de gancho, formato y recuento de palabras.
 - `2026-11-25 19:28 UTC` **acción** — decisión: Sin cambios en voice.edge_rate. Se hace un render de prueba con un episodio sin cifras para medir duración (55–75 s) y palabras de voz (150–200). Si el resultado se pasa, el ajuste se hace en el guion (frases más cortas, 12–13 escenas).
 - `2026-11-25 19:28 UTC` **acción** — decisión: Ningún render con cifras sin evidencia escrita de IT de que el validador de JSON bloquea una cifra sin nota de hipótesis. Hasta entonces, solo se renderizan episodios sin cifras. Los eps. 15, 17, 20, 23 y 24 siguen retenidos.
-- `2026-11-25 00:13 UTC` **publicación** — Ep. 33: ¿Un producto rebajado siempre es un ahorro? Ilustrativo · estado: sent_to_inbox
 
 ## Directivas del consejo
 _Sesión del 2026-11-22_

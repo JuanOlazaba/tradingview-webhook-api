@@ -1071,5 +1071,33 @@
       "status": "SEND_TO_USER_INBOX",
       "post_ids": null
     }
+  },
+  {
+    "number": 36,
+    "slug": "precio-por-unidad-no-por-etiqueta",
+    "title": "¿Qué precio miras al comparar dos productos?",
+    "topic": "Comparar precios por el importe total y no por unidad",
+    "core_idea": "Fijarse solo en el importe de la etiqueta grande puede hacer pagar más por unidad. Comparar por kilo o litro muestra cuál es realmente más barato. Sin cifras ni porcentajes.",
+    "characters": [
+      "Marta"
+    ],
+    "objects": [
+      "cards",
+      "coins",
+      "display",
+      "levers",
+      "logo",
+      "options"
+    ],
+    "question": "El importe total / El precio por kilo o litro / La marca",
+    "status": "sent_to_inbox",
+    "duration": 58.24,
+    "published_at": "2026-11-28T22:20:47.807099Z",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7713350595008645133",
+      "mode": "draft",
+      "status": "SEND_TO_USER_INBOX",
+      "post_ids": null
+    }
   }
 ]
