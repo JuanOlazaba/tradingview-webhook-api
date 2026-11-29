@@ -191,5 +191,16 @@
   "created": "2026-11-25 23:48 UTC",
   "issue": 28,
   "url": "https://github.com/JuanOlazaba/tradingview-webhook-api/issues/28"
+ },
+ {
+  "id": 17,
+  "title": "Incidencia en el episodio 37",
+  "body": "El comité diario no pudo completar el episodio 37:\n\n> Compliance no aprueba el episodio tras las revisiones: [{\"scene\": 1, \"problem\": \"Bloqueo de gobierno: el tema se solapa casi por completo con el ep. 30 ('¿Pagar a plazos sin intereses te sale gratis?'), retenido por la directiva 11 con la incidencia #14 abierta y sin resolver. La ficha dice que el ep. 37 lo 'sustituye', pero esa confirmación escrita de Operaciones sigue pendiente. Tampoco consta que el validador de JSON esté verificado por escrito (directiva 3). El gancho cumple la regla: pregunta, 7 palabras, formato mito.\", \"fix\": \"Operaciones registra por escrito que el ep. 37 sustituye o diferencia al ep. 30, con la incidencia #14 enlazada y su motivo de cierre documentado. Hasta entonces no pasa a render. Si no se confirma, cambiar de tema o enfocar el ep. 37 en otro ángulo (por ejemp\n\nIT lo reintentará en la próxima ejecución. Responde solo si quieres dar instrucciones.",
+  "by": "Operaciones",
+  "status": "pending",
+  "apply_on_yes": {},
+  "created": "2026-11-29 22:18 UTC",
+  "issue": 29,
+  "url": "https://github.com/JuanOlazaba/tradingview-webhook-api/issues/29"
  }
 ]

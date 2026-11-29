@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-11-29 18:46 UTC · se regenera en cada reunión_
+_Actualizado: 2026-11-29 22:18 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -12,11 +12,12 @@ _Actualizado: 2026-11-29 18:46 UTC · se regenera en cada reunión_
 - **Incidencia en el episodio 30** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/26) · pedido por Operaciones el 2026-11-20 22:22 UTC
 - **Incidencia en el episodio 31** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/27) · pedido por Operaciones el 2026-11-21 23:57 UTC
 - **Incidencia en el episodio 34** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/28) · pedido por Operaciones el 2026-11-25 23:48 UTC
+- **Incidencia en el episodio 37** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/29) · pedido por Operaciones el 2026-11-29 22:18 UTC
 
 ## Estado
 - Episodios: 36 · en colchón (listos): 0
 - TikTok: 3 seguidores · 7 me gusta · 3 vídeos
-- Coste de IA: hoy 0.01 $ · este mes 14.81 $ de 20 $ · total 14.81 $
+- Coste de IA: hoy 0.41 $ · este mes 15.21 $ de 20 $ · total 15.21 $
 
 ## Episodios
 | # | Título | Estado |
@@ -38,6 +39,7 @@ _Actualizado: 2026-11-29 18:46 UTC · se regenera en cada reunión_
 | 22 | [Para no pagar envío, añadiste algo. Te salió más caro.](episodes/ep022/script.txt) | en tus borradores de TikTok |
 
 ## Últimas reuniones
+- [2026-11-29-ep037](minutes/2026-11-29-ep037.md)
 - [2026-11-29-consejo](minutes/2026-11-29-consejo.md)
 - [2026-11-28-ep036](minutes/2026-11-28-ep036.md)
 - [2026-11-28-ep035](minutes/2026-11-28-ep035.md)
@@ -49,9 +51,9 @@ _Actualizado: 2026-11-29 18:46 UTC · se regenera en cada reunión_
 - [2026-11-25-ep033](minutes/2026-11-25-ep033.md)
 - [2026-11-25-1928-mejora-tecnologia](minutes/2026-11-25-1928-mejora-tecnologia.md)
 - [2026-11-24-ep032](minutes/2026-11-24-ep032.md)
-- [2026-11-23-ep032-estudio](minutes/2026-11-23-ep032-estudio.md)
 
 ## Actividad reciente
+- `2026-11-29 22:18 UTC` **incidencia** — Ep. 37: Compliance no aprueba el episodio tras las revisiones: [{"scene": 1, "problem": "Bloqueo de gobierno: el tema se solapa casi por completo con el ep. 30 ('¿Pagar a plazos sin intereses te sale gratis?'), retenido por la directiva 11 con la incidencia #14 abierta y sin resolver. La ficha dice que el e
 - `2026-11-29 18:46 UTC` **consejo** — Sesión semanal: 1. Operaciones confirma antes del 1 dic (martes) la conciliación de los 3 IDs de TikTok con episodio y lo registra. Sin conciliación no se asigna coste ni se renderiza el siguiente episodio.; 2. Operaciones y Marketing verifican hoy los 3 vídeos publicados: etiqueta de contenido generado con IA visi
 - `2026-11-28 22:20 UTC` **publicación** — Ep. 36: ¿Qué precio miras al comparar dos productos? · estado: sent_to_inbox
 - `2026-11-27 23:45 UTC` **publicación** — Ep. 35: ¿Cómo gana dinero una app que es gratis? · estado: sent_to_inbox
@@ -71,7 +73,6 @@ _Actualizado: 2026-11-29 18:46 UTC · se regenera en cada reunión_
 - `2026-11-25 19:28 UTC` **acción** — backlog: Estudio: preparar y renderizar el episodio de prueba sin cifras, midiendo duración total y palabras de voz, y documentar el resultado en el registro. Responsable: Estudio, con Operaciones para la medición. Sin cambiar edge_rate.
 - `2026-11-25 19:28 UTC` **acción** — backlog: IT: entregar hoy evidencia del validador de JSON (prueba con cifra sin nota de hipótesis que debe bloquearse) y registrar bloqueos semanales y episodios que llegan a Compliance sin hipótesis (objetivo cero). Responsable: IT. Prioridad 1.
 - `2026-11-25 19:28 UTC` **acción** — decisión: Catálogo de objetos sin cambios hasta 10 vídeos con datos completos. Rotación de al menos 3 tipos distintos entre episodios consecutivos, y no repetir display como cierre fuerte siempre. Cada ficha registra tipo de gancho, formato y recuento de palabras.
-- `2026-11-25 19:28 UTC` **acción** — decisión: Sin cambios en voice.edge_rate. Se hace un render de prueba con un episodio sin cifras para medir duración (55–75 s) y palabras de voz (150–200). Si el resultado se pasa, el ajuste se hace en el guion (frases más cortas, 12–13 escenas).
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
