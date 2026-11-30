@@ -202,5 +202,23 @@
   "created": "2026-11-29 22:18 UTC",
   "issue": 29,
   "url": "https://github.com/JuanOlazaba/tradingview-webhook-api/issues/29"
+ },
+ {
+  "id": 18,
+  "title": "Decisión sobre #12: verificación manual de la etiqueta de IA en los 3 vídeos",
+  "body": "Recomendado: que verifiques tú en TikTok Studio si la etiqueta de contenido generado con IA está activa en los 3 vídeos publicados y, si falta, que indiques si el aviso de la descripción lo añade Marketing. Coste: 0 €. Riesgo: si no se verifica, los 3 vídeos siguen como no verificados y no se amplifican. Si dices que no: Operaciones intenta verificarlo desde la cuenta, y si no es posible, los 3 quedan no verificados y se documenta el motivo.",
+  "by": "CEO (Riesgos y cumplimiento)",
+  "status": "pending",
+  "apply_on_yes": {
+   "status": "verificacion_manual_aprobada",
+   "videos": [
+    "7703615955884100878",
+    "7703655995985136910",
+    "7703680683335519501"
+   ]
+  },
+  "created": "2026-11-30 22:51 UTC",
+  "issue": 30,
+  "url": "https://github.com/JuanOlazaba/tradingview-webhook-api/issues/30"
  }
 ]

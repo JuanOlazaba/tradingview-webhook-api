@@ -1,0 +1,13 @@
+[01]   ¿Quién garantizaba que una moneda valiera algo?
+[02] // 01 · antes de las monedas  Antes de las monedas, se pagaba con cosas. Ganado, grano, metales.
+[03] // 01 · antes de las monedas  Pero ojo: ¿cuánto valía una vaca? Depende de quién la mirara.
+[04] // 02 · el metal a peso  Los metales eran más cómodos. Se pagaba a peso, en la balanza.
+[05] // 02 · el metal a peso  ¿El problema? Había que pesar y comprobar la pureza en cada trato.
+[06] // 03 · lidia  Hacia el siglo VII a. C., según los historiadores, en Lidia aparece una idea nueva.
+[07] // 03 · lidia  Un trozo de metal con un sello. El sello venía a decir: esto lo garantizo yo.
+[08] // 03 · lidia  Spoiler: según los historiadores, la moneda no era solo metal. Llevaba una garantía.
+[09] // 04 · por qué importa  Ya no hacía falta pesar cada vez. Bastaba con fiarse del sello.
+[10] // 04 · por qué importa  Peso, origen y sello. Tres garantías en una sola pieza.
+[11] // 04 · por qué importa  ¿Y sabes qué? Una moneda funciona mientras alguien confía en ella.
+[12] // 05 · tu turno  ¿Qué daba más confianza en una moneda? A, el metal. B, el sello de quien la emitía. C, el peso exacto. Cuéntalo en comentarios.
+[13]   Esto ha sido Finroots. El dinero, desde la raíz.

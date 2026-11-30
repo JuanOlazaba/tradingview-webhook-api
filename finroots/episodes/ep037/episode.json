@@ -1,0 +1,285 @@
+{
+ "number": 37,
+ "format": "historia_dinero",
+ "slug": "antes-de-las-monedas-quien-garantizaba",
+ "title": "¿Quién garantizaba que una moneda valiera algo?",
+ "topic": "Antes de las monedas: quién garantizaba que el dinero valiera algo",
+ "core_idea": "Antes de las monedas se pagaba con bienes como ganado o metales a peso; las primeras monedas nacieron como garantía de peso y origen, no solo como dinero.",
+ "series": "Finanzas en 1 minuto",
+ "characters": [],
+ "keywords": [
+  "moneda",
+  "confianza",
+  "peso",
+  "sello",
+  "metal",
+  "lidia"
+ ],
+ "scenes": [
+  {
+   "type": "display",
+   "chapter": "",
+   "sfx": "hit",
+   "voice": "¿Quién garantizaba que una moneda valiera algo?",
+   "params": {
+    "lines": [
+     {
+      "text": "¿QUIÉN GARANTIZABA",
+      "color": "bl",
+      "at": 0.2
+     },
+     {
+      "text": "QUE UNA MONEDA",
+      "at": 1.2
+     },
+     {
+      "text": "VALÍA ALGO?",
+      "color": "co",
+      "at": 2.2
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "cards",
+   "chapter": "// 01 · antes de las monedas",
+   "sfx": "deal",
+   "voice": "Antes de las monedas, se pagaba con cosas. Ganado, grano, metales.",
+   "params": {
+    "cards": [
+     {
+      "label": "Ganado",
+      "icon": "leaf"
+     },
+     {
+      "label": "Grano",
+      "icon": "bag"
+     },
+     {
+      "label": "Metal",
+      "icon": "scale",
+      "lit": true
+     }
+    ],
+    "question": "¿Cómo se pagaba?",
+    "question_at": 2.5
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 01 · antes de las monedas",
+   "sfx": "whoosh",
+   "voice": "Pero ojo: ¿cuánto valía una vaca? Depende de quién la mirara.",
+   "params": {
+    "lines": [
+     {
+      "text": "UNA VACA",
+      "color": "bl",
+      "at": 0.3
+     },
+     {
+      "text": "¿CUÁNTO VALE?",
+      "color": "co",
+      "at": 1.8
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "coins",
+   "chapter": "// 02 · el metal a peso",
+   "sfx": "coins",
+   "voice": "Los metales eran más cómodos. Se pagaba a peso, en la balanza.",
+   "params": {
+    "towers": [
+     {
+      "label": "Trozo de metal",
+      "coins": 5,
+      "color": "bl"
+     },
+     {
+      "label": "Otro trozo",
+      "coins": 5
+     }
+    ],
+    "note": "Imagen simbólica, no representa cantidades reales"
+   }
+  },
+  {
+   "type": "cards",
+   "chapter": "// 02 · el metal a peso",
+   "sfx": "ding",
+   "voice": "¿El problema? Había que pesar y comprobar la pureza en cada trato.",
+   "params": {
+    "cards": [
+     {
+      "label": "Pesar",
+      "icon": "scale"
+     },
+     {
+      "label": "Comprobar",
+      "icon": "shield"
+     },
+     {
+      "label": "Perder tiempo",
+      "icon": "clock",
+      "lit": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 03 · lidia",
+   "sfx": "tick",
+   "voice": "Hacia el siglo VII a. C., según los historiadores, en Lidia aparece una idea nueva.",
+   "params": {
+    "lines": [
+     {
+      "text": "LIDIA",
+      "color": "bl",
+      "at": 0.3
+     },
+     {
+      "text": "SIGLO VII A. C.",
+      "color": "co",
+      "at": 1.5
+     }
+    ],
+    "size": "xl",
+    "note": "Fecha aproximada, según la tradición histórica"
+   }
+  },
+  {
+   "type": "coins",
+   "chapter": "// 03 · lidia",
+   "sfx": "cling",
+   "voice": "Un trozo de metal con un sello. El sello venía a decir: esto lo garantizo yo.",
+   "params": {
+    "towers": [
+     {
+      "label": "Metal con sello",
+      "coins": 6,
+      "color": "co"
+     }
+    ],
+    "note": "Imagen simbólica, no representa cantidades reales"
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 03 · lidia",
+   "sfx": "hit2",
+   "voice": "Spoiler: según los historiadores, la moneda no era solo metal. Llevaba una garantía.",
+   "params": {
+    "lines": [
+     {
+      "text": "METAL",
+      "at": 0.3
+     },
+     {
+      "text": "+ SELLO",
+      "color": "bl",
+      "at": 1.3
+     },
+     {
+      "text": "= GARANTÍA",
+      "color": "co",
+      "at": 2.3
+     }
+    ],
+    "size": "xl",
+    "note": "Datos históricos en tono general"
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 04 · por qué importa",
+   "sfx": "thud",
+   "voice": "Ya no hacía falta pesar cada vez. Bastaba con fiarse del sello.",
+   "params": {
+    "lines": [
+     {
+      "text": "SE ACABÓ PESAR",
+      "color": "bl",
+      "at": 0.3
+     },
+     {
+      "text": "BASTA EL SELLO",
+      "color": "co",
+      "at": 1.8
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "cards",
+   "chapter": "// 04 · por qué importa",
+   "sfx": "deal",
+   "voice": "Peso, origen y sello. Tres garantías en una sola pieza.",
+   "params": {
+    "cards": [
+     {
+      "label": "Peso",
+      "icon": "scale"
+     },
+     {
+      "label": "Origen",
+      "icon": "building"
+     },
+     {
+      "label": "Sello",
+      "icon": "shield",
+      "lit": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 04 · por qué importa",
+   "sfx": "rise",
+   "voice": "¿Y sabes qué? Una moneda funciona mientras alguien confía en ella.",
+   "params": {
+    "lines": [
+     {
+      "text": "MONEDA =",
+      "at": 0.3
+     },
+     {
+      "text": "CONFIANZA",
+      "color": "co",
+      "at": 1.5
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "options",
+   "chapter": "// 05 · tu turno",
+   "sfx": "pop",
+   "voice": "¿Qué daba más confianza en una moneda? A, el metal. B, el sello de quien la emitía. C, el peso exacto. Cuéntalo en comentarios.",
+   "params": {
+    "options": [
+     "A) El metal",
+     "B) El sello de quien la emitía",
+     "C) El peso exacto"
+    ],
+    "disclaimer": "Contenido educativo. No es asesoramiento financiero ni recomendación de inversión. Invertir conlleva riesgos. Cifras ilustrativas. Vídeo creado con ayuda de IA."
+   }
+  },
+  {
+   "type": "logo",
+   "chapter": "",
+   "sfx": "cling",
+   "voice": "Esto ha sido Finroots. El dinero, desde la raíz.",
+   "params": {
+    "next": "Y hoy, ¿quién garantiza que un billete vale lo que dice?"
+   }
+  }
+ ]
+}

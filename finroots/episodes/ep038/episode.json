@@ -1,0 +1,261 @@
+{
+ "number": 38,
+ "format": "como_funciona",
+ "slug": "por-que-un-billete-vale-lo-que-dice",
+ "title": "¿Por qué un billete vale lo que dice?",
+ "topic": "Por qué un billete vale lo que dice",
+ "core_idea": "Un billete no vale por el papel, sino por la confianza en quien lo emite y en las reglas que lo sostienen.",
+ "series": "Finanzas en 1 minuto",
+ "characters": [
+  "Lucía"
+ ],
+ "keywords": [
+  "billete",
+  "confianz",
+  "regla",
+  "emit",
+  "papel"
+ ],
+ "scenes": [
+  {
+   "type": "display",
+   "chapter": "",
+   "sfx": "hit",
+   "voice": "Un billete es solo papel. ¿Por qué lo aceptas?",
+   "params": {
+    "lines": [
+     {
+      "text": "SOLO PAPEL",
+      "color": "co",
+      "at": 0.2
+     },
+     {
+      "text": "¿Y LO ACEPTAS?",
+      "at": 1.6
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "cards",
+   "chapter": "// 01 · el problema",
+   "sfx": "deal",
+   "voice": "Lucía paga un café con un billete. El camarero ni lo piensa. Spoiler: ahí hay un acuerdo enorme.",
+   "params": {
+    "cards": [
+     {
+      "label": "Café",
+      "icon": "bag"
+     },
+     {
+      "label": "Billete",
+      "icon": "coin",
+      "lit": true
+     },
+     {
+      "label": "Acuerdo",
+      "icon": "scale"
+     }
+    ],
+    "question": "¿Por qué no duda?",
+    "question_at": 3.5
+   }
+  },
+  {
+   "type": "levers",
+   "chapter": "// 02 · quién lo respalda",
+   "sfx": "tick",
+   "voice": "Primero, alguien lo emite. Un banco central, con reglas claras. No lo imprime cualquiera.",
+   "params": {
+    "title": "Quién lo respalda",
+    "levers": [
+     {
+      "label": "Emisor reconocido",
+      "sub": "Un banco central",
+      "from": 10,
+      "to": 85
+     },
+     {
+      "label": "Reglas claras",
+      "sub": "Cuánto se emite",
+      "from": 10,
+      "to": 80
+     }
+    ]
+   }
+  },
+  {
+   "type": "coins",
+   "chapter": "// 02 · quién lo respalda",
+   "sfx": "coins",
+   "voice": "El papel cuesta poco. Lo que pesa es la confianza que lleva detrás. Eso no se imprime.",
+   "params": {
+    "towers": [
+     {
+      "label": "Papel",
+      "coins": 1
+     },
+     {
+      "label": "Confianza",
+      "coins": 12,
+      "color": "co"
+     }
+    ],
+    "note": "Comparación visual, sin importes."
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 03 · la idea",
+   "sfx": "hit2",
+   "voice": "Un billete vale por confianza. Y la confianza se construye.",
+   "params": {
+    "lines": [
+     {
+      "text": "VALE POR",
+      "at": 0.2
+     },
+     {
+      "text": "CONFIANZA",
+      "color": "co",
+      "at": 1.2
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "cards",
+   "chapter": "// 03 · la idea",
+   "sfx": "deal",
+   "voice": "Tres piezas: quién lo emite, qué reglas lo sostienen y quién lo acepta. Si una falla, todo tambalea.",
+   "params": {
+    "cards": [
+     {
+      "label": "Quién emite",
+      "icon": "building"
+     },
+     {
+      "label": "Reglas",
+      "icon": "scale",
+      "lit": true
+     },
+     {
+      "label": "Quién acepta",
+      "icon": "card"
+     }
+    ]
+   }
+  },
+  {
+   "type": "levers",
+   "chapter": "// 03 · la idea",
+   "sfx": "rise",
+   "voice": "Y la tercera pieza es de todos. Tú lo aceptas porque sabes que el siguiente también lo hará.",
+   "params": {
+    "title": "Aceptación compartida",
+    "levers": [
+     {
+      "label": "Tú lo aceptas",
+      "from": 20,
+      "to": 90
+     },
+     {
+      "label": "El siguiente lo acepta",
+      "from": 20,
+      "to": 90
+     },
+     {
+      "label": "Todos a la vez",
+      "from": 10,
+      "to": 95
+     }
+    ]
+   }
+  },
+  {
+   "type": "piggies",
+   "chapter": "// 04 · qué cambia",
+   "sfx": "ding",
+   "voice": "Con confianza alta, el billete circula sin fricción. Con confianza baja, todo se complica. Pero ojo: se nota rápido.",
+   "params": {
+    "pigs": [
+     {
+      "name": "Confianza alta",
+      "tag": "circula fácil",
+      "fill": 0.9
+     },
+     {
+      "name": "Confianza baja",
+      "tag": "se complica",
+      "fill": 0.2
+     }
+    ],
+    "note": "Comparación visual, sin importes."
+   }
+  },
+  {
+   "type": "cards",
+   "chapter": "// 04 · compruébalo hoy",
+   "sfx": "pop",
+   "voice": "Hoy puedes comprobarlo. Mira un billete: verás señales de seguridad y quién lo emite. Son parte del respaldo.",
+   "params": {
+    "cards": [
+     {
+      "label": "Emisor",
+      "icon": "building"
+     },
+     {
+      "label": "Seguridad",
+      "icon": "shield",
+      "lit": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "display",
+   "chapter": "// 04 · compruébalo hoy",
+   "sfx": "hit",
+   "voice": "Así que no pagas con papel. Pagas con confianza compartida.",
+   "params": {
+    "lines": [
+     {
+      "text": "NO PAGAS",
+      "at": 0.2
+     },
+     {
+      "text": "CON PAPEL",
+      "color": "co",
+      "at": 1.2
+     }
+    ],
+    "size": "xl"
+   }
+  },
+  {
+   "type": "options",
+   "chapter": "// 05 · tu turno",
+   "sfx": "ding",
+   "voice": "Tu turno. ¿En qué se apoya el valor de un billete?",
+   "params": {
+    "options": [
+     "En el papel mismo",
+     "En la confianza y las reglas que lo respaldan",
+     "En que todos lo acepten a la vez"
+    ],
+    "disclaimer": "Contenido educativo. No es asesoramiento financiero ni recomendación de inversión. Invertir conlleva riesgos. Cifras ilustrativas. Vídeo creado con ayuda de IA."
+   }
+  },
+  {
+   "type": "logo",
+   "chapter": "",
+   "sfx": "cling",
+   "voice": "Esto ha sido Finroots. El dinero, desde la raíz.",
+   "params": {
+    "next": "Siguiente: ¿qué pasa cuando esa confianza se pierde?"
+   }
+  }
+ ]
+}

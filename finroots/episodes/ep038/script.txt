@@ -1,0 +1,12 @@
+[01]   Un billete es solo papel. ¿Por qué lo aceptas?
+[02] // 01 · el problema  Lucía paga un café con un billete. El camarero ni lo piensa. Spoiler: ahí hay un acuerdo enorme.
+[03] // 02 · quién lo respalda  Primero, alguien lo emite. Un banco central, con reglas claras. No lo imprime cualquiera.
+[04] // 02 · quién lo respalda  El papel cuesta poco. Lo que pesa es la confianza que lleva detrás. Eso no se imprime.
+[05] // 03 · la idea  Un billete vale por confianza. Y la confianza se construye.
+[06] // 03 · la idea  Tres piezas: quién lo emite, qué reglas lo sostienen y quién lo acepta. Si una falla, todo tambalea.
+[07] // 03 · la idea  Y la tercera pieza es de todos. Tú lo aceptas porque sabes que el siguiente también lo hará.
+[08] // 04 · qué cambia  Con confianza alta, el billete circula sin fricción. Con confianza baja, todo se complica. Pero ojo: se nota rápido.
+[09] // 04 · compruébalo hoy  Hoy puedes comprobarlo. Mira un billete: verás señales de seguridad y quién lo emite. Son parte del respaldo.
+[10] // 04 · compruébalo hoy  Así que no pagas con papel. Pagas con confianza compartida.
+[11] // 05 · tu turno  Tu turno. ¿En qué se apoya el valor de un billete?
+[12]   Esto ha sido Finroots. El dinero, desde la raíz.

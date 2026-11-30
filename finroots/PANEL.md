@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-11-29 22:18 UTC · se regenera en cada reunión_
+_Actualizado: 2026-11-30 22:53 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -13,15 +13,18 @@ _Actualizado: 2026-11-29 22:18 UTC · se regenera en cada reunión_
 - **Incidencia en el episodio 31** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/27) · pedido por Operaciones el 2026-11-21 23:57 UTC
 - **Incidencia en el episodio 34** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/28) · pedido por Operaciones el 2026-11-25 23:48 UTC
 - **Incidencia en el episodio 37** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/29) · pedido por Operaciones el 2026-11-29 22:18 UTC
+- **Decisión sobre #12: verificación manual de la etiqueta de IA en los 3 vídeos** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/30) · pedido por CEO (Riesgos y cumplimiento) el 2026-11-30 22:51 UTC
 
 ## Estado
-- Episodios: 36 · en colchón (listos): 0
+- Episodios: 38 · en colchón (listos): 1 (38)
 - TikTok: 3 seguidores · 7 me gusta · 3 vídeos
-- Coste de IA: hoy 0.41 $ · este mes 15.21 $ de 20 $ · total 15.21 $
+- Coste de IA: hoy 0.43 $ · este mes 15.64 $ de 20 $ · total 15.64 $
 
 ## Episodios
 | # | Título | Estado |
 |---|---|---|
+| 38 | [¿Por qué un billete vale lo que dice?](episodes/ep038/script.txt) | en colchón |
+| 37 | [¿Quién garantizaba que una moneda valiera algo?](episodes/ep037/script.txt) | en tus borradores de TikTok |
 | 36 | [¿Qué precio miras al comparar dos productos?](episodes/ep036/script.txt) | en tus borradores de TikTok |
 | 35 | [¿Cómo gana dinero una app que es gratis?](episodes/ep035/script.txt) | en tus borradores de TikTok |
 | 34 | [¿Qué hace frágil una compra a crédito?](episodes/ep034/script.txt) | en tus borradores de TikTok |
@@ -35,10 +38,11 @@ _Actualizado: 2026-11-29 22:18 UTC · se regenera en cada reunión_
 | 26 | [¿Qué firmas cuando pulsas acepto?](episodes/ep026/script.txt) | en tus borradores de TikTok |
 | 25 | [¿Hace falta mucho dinero para empezar a invertir?](episodes/ep025/script.txt) | en tus borradores de TikTok |
 | 24 | [Un café de 2 € suma 504 € al año. Ilustrativo.](episodes/ep024/script.txt) | en tus borradores de TikTok |
-| 23 | [¿Una comisión del 1 % te quita 10.785 €? Ilustrativo.](episodes/ep023/script.txt) | en tus borradores de TikTok |
-| 22 | [Para no pagar envío, añadiste algo. Te salió más caro.](episodes/ep022/script.txt) | en tus borradores de TikTok |
 
 ## Últimas reuniones
+- [2026-11-30-ep038-estudio](minutes/2026-11-30-ep038-estudio.md)
+- [2026-11-30-ep037](minutes/2026-11-30-ep037.md)
+- [2026-11-30-2251-mejora-riesgos](minutes/2026-11-30-2251-mejora-riesgos.md)
 - [2026-11-29-ep037](minutes/2026-11-29-ep037.md)
 - [2026-11-29-consejo](minutes/2026-11-29-consejo.md)
 - [2026-11-28-ep036](minutes/2026-11-28-ep036.md)
@@ -48,11 +52,19 @@ _Actualizado: 2026-11-29 22:18 UTC · se regenera en cada reunión_
 - [2026-11-27-1904-mejora-finanzas](minutes/2026-11-27-1904-mejora-finanzas.md)
 - [2026-11-26-ep034](minutes/2026-11-26-ep034.md)
 - [2026-11-25-ep034-estudio](minutes/2026-11-25-ep034-estudio.md)
-- [2026-11-25-ep033](minutes/2026-11-25-ep033.md)
-- [2026-11-25-1928-mejora-tecnologia](minutes/2026-11-25-1928-mejora-tecnologia.md)
-- [2026-11-24-ep032](minutes/2026-11-24-ep032.md)
 
 ## Actividad reciente
+- `2026-11-30 22:53 UTC` **episodio** — Ep. 38 escrito y aprobado por Compliance: ¿Por qué un billete vale lo que dice?
+- `2026-11-30 22:51 UTC` **reunión** — Riesgos y cumplimiento: Los 3 vídeos publicados siguen NO VERIFICADOS en etiqueta de IA y aviso; Operaciones y Marketing los verifican y documentan antes del 2 dic. Los eps. 15, 17, 20, 23, 24, 25, 27, 28 y 30 siguen retenid
+- `2026-11-30 22:51 UTC` **acción** — petición al dueño: Decisión sobre #12: verificación manual de la etiqueta de IA en los 3 vídeos
+- `2026-11-30 22:51 UTC` **acción** — backlog: Estudio: obtener fuente verificable para los datos históricos de los eps. 31 y 34 (1929) y enviarla a Compliance antes de cualquier render. Sin nombres reales de entidades en el ep. 35. Responsable: Estudio con Compliance.
+- `2026-11-30 22:51 UTC` **acción** — backlog: Marketing: revisar hoy las descripciones de los 3 vídeos, añadir el aviso breve donde falte y registrar captura y hora. Responsable: Marketing. Sin mencionar plantilla ni CTA.
+- `2026-11-30 22:51 UTC` **acción** — backlog: Operaciones: verificar en TikTok Studio la etiqueta de IA de los 3 vídeos y registrar captura y fecha antes del 2 dic. Responsable: Operaciones, con Marketing para el aviso en descripción. Medida: 3/3 documentados.
+- `2026-11-30 22:51 UTC` **acción** — decisión: Los eps. 31 y 34 requieren fuente verificable para los datos históricos antes de render. El ep. 35 no nombra apps ni empresas y su lenguaje sobre 'datos' pasa revisión escrita de Compliance. El ep. 26 dice 'puede' y no 'se cede' como regla general.
+- `2026-11-30 22:51 UTC` **acción** — decisión: No se reescriben los títulos publicados. Desde el próximo render, todo título se formula como pregunta de concepto, sin cifras ni verbos de promesa, y Marketing lo valida antes de programar. Los eps. 34 y 35 no se programan hasta cumplir sus condiciones.
+- `2026-11-30 22:51 UTC` **acción** — decisión: Los 3 vídeos publicados (ids 7703615955884100878, 7703655995985136910, 7703680683335519501) siguen NO VERIFICADOS hasta documentar en el registro, con captura y fecha, la etiqueta de contenido generado con IA y el aviso en la descripción. Operaciones verifica la etiqueta y Marketing añade el aviso donde falte, antes del 2 dic. Si la etiqueta no es verificable desde la cuenta, la verificación la hace el dueño (#12).
+- `2026-11-30 22:51 UTC` **publicación** — Ep. 37: ¿Quién garantizaba que una moneda valiera algo? · estado: sent_to_inbox
+- `2026-11-30 22:44 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-11-29 22:18 UTC` **incidencia** — Ep. 37: Compliance no aprueba el episodio tras las revisiones: [{"scene": 1, "problem": "Bloqueo de gobierno: el tema se solapa casi por completo con el ep. 30 ('¿Pagar a plazos sin intereses te sale gratis?'), retenido por la directiva 11 con la incidencia #14 abierta y sin resolver. La ficha dice que el e
 - `2026-11-29 18:46 UTC` **consejo** — Sesión semanal: 1. Operaciones confirma antes del 1 dic (martes) la conciliación de los 3 IDs de TikTok con episodio y lo registra. Sin conciliación no se asigna coste ni se renderiza el siguiente episodio.; 2. Operaciones y Marketing verifican hoy los 3 vídeos publicados: etiqueta de contenido generado con IA visi
 - `2026-11-28 22:20 UTC` **publicación** — Ep. 36: ¿Qué precio miras al comparar dos productos? · estado: sent_to_inbox
@@ -62,17 +74,6 @@ _Actualizado: 2026-11-29 22:18 UTC · se regenera en cada reunión_
 - `2026-11-27 19:04 UTC` **acción** — backlog: IT: incluir en el registro de cada episodio el campo de coste (tokens de entrada y salida por rol, segundos de voz y tiempo de render), rellenado por el validador JSON cuando haya datos reales. Sin valores estimados. Responsable: IT. Prioridad tras la validación de bloqueo (directiva 3).
 - `2026-11-27 19:04 UTC` **acción** — backlog: Marketing: redactar y aplicar un checklist único de publicación (etiqueta de IA verificada, aviso legal breve en la descripción, ID de TikTok registrado y respuesta manual estándar), para que la publicación no dependa de la revisión del dueño. Responsable: Marketing, con verificación de Operaciones. Sin incluir CTA a la plantilla hasta visto bueno escrito de Compliance y sí del dueño.
 - `2026-11-27 19:04 UTC` **acción** — decisión: No se presenta ninguna cifra de coste por vídeo ni previsión de ingresos hasta tener datos reales de tokens, voz y render (directiva 10) y 10 vídeos con datos completos (directiva 8). Se usa solo la medición ya prevista, sin estimaciones.
-- `2026-11-27 19:04 UTC` **acción** — decisión: Mantener el gasto en 0 € (voz premium, música con licencia y herramientas nuevas) hasta que el dueño fije el umbral de audiencia para voz premium (#10). No se contrata nada nuevo en este periodo.
-- `2026-11-27 00:08 UTC` **publicación** — Ep. 34: ¿Qué hace frágil una compra a crédito? · estado: sent_to_inbox
-- `2026-11-26 23:59 UTC` **reanudación** — Se reinició el límite (Presupuesto diario de IA alcanzado (1.05 $ de 1.0 $)); retomamos donde lo dejamos.
-- `2026-11-25 23:48 UTC` **incidencia** — Ep. 34: Compliance no aprueba el episodio tras las revisiones: [{"scene": 1, "problem": "El gancho afirma en presente que el billete 'sigue valiendo'. Es correcto, pero la ficha no registra todavía la comprobación de vigencia del curso legal en la web del BCE ni la fuente. Sin ese registro no se puede dar e
-- `2026-11-25 23:48 UTC` **pausa** — Presupuesto diario de IA alcanzado (1.05 $ de 1.0 $). Retomamos a partir de 2026-11-26 00:05 UTC.
-- `2026-11-25 19:30 UTC` **incidencia** — No se pudo escribir el ep. 34: El episodio no pasa la validación técnica: escena 3: repite el mismo objeto 'cards' que la anterior
-- `2026-11-25 19:28 UTC` **reunión** — Calidad de vídeo y tecnología: La reunión de calidad de vídeo y tecnología acuerda priorizar la fiabilidad de la cadena: el validador de JSON sigue pendiente de confirmación, así que ningún episodio con cifras se renderiza sin pasa
-- `2026-11-25 19:28 UTC` **acción** — biblia: Nota de continuidad (25 nov): el ritmo de la serie se ajusta con frases más cort
-- `2026-11-25 19:28 UTC` **acción** — backlog: Estudio: preparar y renderizar el episodio de prueba sin cifras, midiendo duración total y palabras de voz, y documentar el resultado en el registro. Responsable: Estudio, con Operaciones para la medición. Sin cambiar edge_rate.
-- `2026-11-25 19:28 UTC` **acción** — backlog: IT: entregar hoy evidencia del validador de JSON (prueba con cifra sin nota de hipótesis que debe bloquearse) y registrar bloqueos semanales y episodios que llegan a Compliance sin hipótesis (objetivo cero). Responsable: IT. Prioridad 1.
-- `2026-11-25 19:28 UTC` **acción** — decisión: Catálogo de objetos sin cambios hasta 10 vídeos con datos completos. Rotación de al menos 3 tipos distintos entre episodios consecutivos, y no repetir display como cierre fuerte siempre. Cada ficha registra tipo de gancho, formato y recuento de palabras.
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
@@ -102,9 +103,6 @@ _Sesión del 2026-11-29_
 {"followers": 100, "avg_views": 150}
 
 ## Decisiones recientes de dirección
-- 2026-11-20 · Horarios (19:00–21:00 Madrid), hashtags (4–6) y rotación de formatos (Historia del dinero, Mito o realidad, A vs B, sin repetir los dos anteriores) se mantienen sin cambios hasta tener 10 vídeos publicados con datos completos. Franja de mediodía solo en 2–3 vídeos, según acuerdo del consejo.
-- 2026-11-20 · Retención: no se reporta retención a 3 s ni por formato hasta confirmar exportación desde TikTok Studio. Mientras tanto se registran visitas al perfil, clics en bio, likes, compartidos y comentarios a 24 h y 72 h. Sin conclusiones antes de 10 vídeos.
-- 2026-11-20 · Comentarios: respuesta en las primeras 2 horas, solo con contenido general y la plantilla manual estándar cuando esté autorizada. Sin pedir, copiar ni guardar datos personales. Se contabilizan las respuestas al cierre A/B/C como indicador de interés por el concepto.
 - 2026-11-20 · CTA: se mantiene el máximo de 1 de cada 4 vídeos con llamada a la acción. 'Comenta PLANTILLA' y la distribución cruzada permanecen desactivados hasta el visto bueno escrito de Compliance y el sí del dueño.
 - 2026-11-23 · Se mantienen bloqueados el CTA 'Comenta PLANTILLA', el envío del PDF y la fijación de la descripción hasta el visto bueno escrito de Compliance y el sí del dueño. Ningún CTA a la plantilla antes de esa doble aprobación.
 - 2026-11-23 · Newsletter, afiliados y guía de pago permanecen aplazados. El umbral de 1.000 seguidores y 150 vistas por vídeo queda como propuesta de Marketing; no se usa como criterio hasta que lo fije el dueño. Ninguna cuenta ni acuerdo nuevo sin su sí.
@@ -114,6 +112,9 @@ _Sesión del 2026-11-29_
 - 2026-11-25 · Catálogo de objetos sin cambios hasta 10 vídeos con datos completos. Rotación de al menos 3 tipos distintos entre episodios consecutivos, y no repetir display como cierre fuerte siempre. Cada ficha registra tipo de gancho, formato y recuento de palabras.
 - 2026-11-27 · Mantener el gasto en 0 € (voz premium, música con licencia y herramientas nuevas) hasta que el dueño fije el umbral de audiencia para voz premium (#10). No se contrata nada nuevo en este periodo.
 - 2026-11-27 · No se presenta ninguna cifra de coste por vídeo ni previsión de ingresos hasta tener datos reales de tokens, voz y render (directiva 10) y 10 vídeos con datos completos (directiva 8). Se usa solo la medición ya prevista, sin estimaciones.
+- 2026-11-30 · Los 3 vídeos publicados (ids 7703615955884100878, 7703655995985136910, 7703680683335519501) siguen NO VERIFICADOS hasta documentar en el registro, con captura y fecha, la etiqueta de contenido generado con IA y el aviso en la descripción. Operaciones verifica la etiqueta y Marketing añade el aviso donde falte, antes del 2 dic. Si la etiqueta no es verificable desde la cuenta, la verificación la hace el dueño (#12).
+- 2026-11-30 · No se reescriben los títulos publicados. Desde el próximo render, todo título se formula como pregunta de concepto, sin cifras ni verbos de promesa, y Marketing lo valida antes de programar. Los eps. 34 y 35 no se programan hasta cumplir sus condiciones.
+- 2026-11-30 · Los eps. 31 y 34 requieren fuente verificable para los datos históricos antes de render. El ep. 35 no nombra apps ni empresas y su lenguaje sobre 'datos' pasa revisión escrita de Compliance. El ep. 26 dice 'puede' y no 'se cede' como regla general.
 
 ---
 Registro completo: [actas](minutes/) · [informes](reports/) · [actividad](state/activity.jsonl) · [costes](state/costs.json) · [peticiones](state/owner_requests.json)
