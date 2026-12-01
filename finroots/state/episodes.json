@@ -1144,6 +1144,15 @@
       "options",
       "piggies"
     ],
-    "status": "ready"
+    "status": "sent_to_inbox",
+    "question": "En el papel mismo / En la confianza y las reglas que lo respaldan / En que todos lo acepten a la vez",
+    "duration": 58.233,
+    "published_at": "2026-12-01T06:08:33.784892Z",
+    "tiktok": {
+      "publish_id": "v_inbox_file~v2.7714213383712737294",
+      "mode": "draft",
+      "status": "SEND_TO_USER_INBOX",
+      "post_ids": null
+    }
   }
 ]
