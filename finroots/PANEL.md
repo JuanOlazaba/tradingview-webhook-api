@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-01 06:08 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-02 13:15 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -14,6 +14,7 @@ _Actualizado: 2026-12-01 06:08 UTC · se regenera en cada reunión_
 - **Incidencia en el episodio 34** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/28) · pedido por Operaciones el 2026-11-25 23:48 UTC
 - **Incidencia en el episodio 37** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/29) · pedido por Operaciones el 2026-11-29 22:18 UTC
 - **Decisión sobre #12: verificación manual de la etiqueta de IA en los 3 vídeos** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/30) · pedido por CEO (Riesgos y cumplimiento) el 2026-11-30 22:51 UTC
+- **Incidencia en el episodio 39** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/31) · pedido por Operaciones el 2026-12-02 13:15 UTC
 
 ## Estado
 - Episodios: 38 · en colchón (listos): 0
@@ -40,6 +41,7 @@ _Actualizado: 2026-12-01 06:08 UTC · se regenera en cada reunión_
 | 24 | [Un café de 2 € suma 504 € al año. Ilustrativo.](episodes/ep024/script.txt) | en tus borradores de TikTok |
 
 ## Últimas reuniones
+- [2026-12-02-ep039](minutes/2026-12-02-ep039.md)
 - [2026-12-01-ep038](minutes/2026-12-01-ep038.md)
 - [2026-11-30-ep038-estudio](minutes/2026-11-30-ep038-estudio.md)
 - [2026-11-30-ep037](minutes/2026-11-30-ep037.md)
@@ -51,9 +53,9 @@ _Actualizado: 2026-12-01 06:08 UTC · se regenera en cada reunión_
 - [2026-11-27-ep035-estudio](minutes/2026-11-27-ep035-estudio.md)
 - [2026-11-27-ep034](minutes/2026-11-27-ep034.md)
 - [2026-11-27-1904-mejora-finanzas](minutes/2026-11-27-1904-mejora-finanzas.md)
-- [2026-11-26-ep034](minutes/2026-11-26-ep034.md)
 
 ## Actividad reciente
+- `2026-12-02 13:15 UTC` **incidencia** — Ep. 39: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChcxgcSADsT3m4sb1kCUy'}
 - `2026-12-01 06:08 UTC` **publicación** — Ep. 38: ¿Por qué un billete vale lo que dice? · estado: sent_to_inbox
 - `2026-11-30 22:53 UTC` **episodio** — Ep. 38 escrito y aprobado por Compliance: ¿Por qué un billete vale lo que dice?
 - `2026-11-30 22:51 UTC` **reunión** — Riesgos y cumplimiento: Los 3 vídeos publicados siguen NO VERIFICADOS en etiqueta de IA y aviso; Operaciones y Marketing los verifican y documentan antes del 2 dic. Los eps. 15, 17, 20, 23, 24, 25, 27, 28 y 30 siguen retenid
@@ -73,7 +75,6 @@ _Actualizado: 2026-12-01 06:08 UTC · se regenera en cada reunión_
 - `2026-11-27 19:05 UTC` **episodio** — Ep. 35 escrito y aprobado por Compliance: ¿Cómo gana dinero una app que es gratis?
 - `2026-11-27 19:04 UTC` **reunión** — Finanzas y costes: Publicados 3 vídeos con 3 seguidores y 341 vistas en total (media de unas 114). Muestra insuficiente para conclusiones y sin datos reales de coste, así que no hay previsión de ingresos ni gasto nuevo.
 - `2026-11-27 19:04 UTC` **acción** — backlog: IT: incluir en el registro de cada episodio el campo de coste (tokens de entrada y salida por rol, segundos de voz y tiempo de render), rellenado por el validador JSON cuando haya datos reales. Sin valores estimados. Responsable: IT. Prioridad tras la validación de bloqueo (directiva 3).
-- `2026-11-27 19:04 UTC` **acción** — backlog: Marketing: redactar y aplicar un checklist único de publicación (etiqueta de IA verificada, aviso legal breve en la descripción, ID de TikTok registrado y respuesta manual estándar), para que la publicación no dependa de la revisión del dueño. Responsable: Marketing, con verificación de Operaciones. Sin incluir CTA a la plantilla hasta visto bueno escrito de Compliance y sí del dueño.
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
