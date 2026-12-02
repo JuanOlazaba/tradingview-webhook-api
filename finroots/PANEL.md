@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-02 13:15 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-02 15:46 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -55,6 +55,8 @@ _Actualizado: 2026-12-02 13:15 UTC · se regenera en cada reunión_
 - [2026-11-27-1904-mejora-finanzas](minutes/2026-11-27-1904-mejora-finanzas.md)
 
 ## Actividad reciente
+- `2026-12-02 15:46 UTC` **incidencia** — Ep. 39: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdACjKGQzBfQvQSEBPuk'}
+- `2026-12-02 15:46 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-02 13:15 UTC` **incidencia** — Ep. 39: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChcxgcSADsT3m4sb1kCUy'}
 - `2026-12-01 06:08 UTC` **publicación** — Ep. 38: ¿Por qué un billete vale lo que dice? · estado: sent_to_inbox
 - `2026-11-30 22:53 UTC` **episodio** — Ep. 38 escrito y aprobado por Compliance: ¿Por qué un billete vale lo que dice?
@@ -73,8 +75,6 @@ _Actualizado: 2026-12-02 13:15 UTC · se regenera en cada reunión_
 - `2026-11-28 22:20 UTC` **publicación** — Ep. 36: ¿Qué precio miras al comparar dos productos? · estado: sent_to_inbox
 - `2026-11-27 23:45 UTC` **publicación** — Ep. 35: ¿Cómo gana dinero una app que es gratis? · estado: sent_to_inbox
 - `2026-11-27 19:05 UTC` **episodio** — Ep. 35 escrito y aprobado por Compliance: ¿Cómo gana dinero una app que es gratis?
-- `2026-11-27 19:04 UTC` **reunión** — Finanzas y costes: Publicados 3 vídeos con 3 seguidores y 341 vistas en total (media de unas 114). Muestra insuficiente para conclusiones y sin datos reales de coste, así que no hay previsión de ingresos ni gasto nuevo.
-- `2026-11-27 19:04 UTC` **acción** — backlog: IT: incluir en el registro de cada episodio el campo de coste (tokens de entrada y salida por rol, segundos de voz y tiempo de render), rellenado por el validador JSON cuando haya datos reales. Sin valores estimados. Responsable: IT. Prioridad tras la validación de bloqueo (directiva 3).
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
