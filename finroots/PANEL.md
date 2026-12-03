@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-03 11:46 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-03 17:37 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -41,6 +41,7 @@ _Actualizado: 2026-12-03 11:46 UTC · se regenera en cada reunión_
 | 24 | [Un café de 2 € suma 504 € al año. Ilustrativo.](episodes/ep024/script.txt) | en tus borradores de TikTok |
 
 ## Últimas reuniones
+- [2026-12-03-ep039](minutes/2026-12-03-ep039.md)
 - [2026-12-03-1146-mejora-contenido](minutes/2026-12-03-1146-mejora-contenido.md)
 - [2026-12-02-ep039](minutes/2026-12-02-ep039.md)
 - [2026-12-01-ep038](minutes/2026-12-01-ep038.md)
@@ -52,9 +53,9 @@ _Actualizado: 2026-12-03 11:46 UTC · se regenera en cada reunión_
 - [2026-11-28-ep036](minutes/2026-11-28-ep036.md)
 - [2026-11-28-ep035](minutes/2026-11-28-ep035.md)
 - [2026-11-27-ep035-estudio](minutes/2026-11-27-ep035-estudio.md)
-- [2026-11-27-ep034](minutes/2026-11-27-ep034.md)
 
 ## Actividad reciente
+- `2026-12-03 17:37 UTC` **incidencia** — Ep. 39: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChfCWKzo1CmuQke2USWCd'}
 - `2026-12-03 11:46 UTC` **incidencia** — Reunión Contenido y colchón de episodios: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChejhxXAE6FtmtzgM3vh5'}
 - `2026-12-02 15:46 UTC` **incidencia** — Ep. 39: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdACjKGQzBfQvQSEBPuk'}
 - `2026-12-02 15:46 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
@@ -74,7 +75,6 @@ _Actualizado: 2026-12-03 11:46 UTC · se regenera en cada reunión_
 - `2026-11-29 22:18 UTC` **incidencia** — Ep. 37: Compliance no aprueba el episodio tras las revisiones: [{"scene": 1, "problem": "Bloqueo de gobierno: el tema se solapa casi por completo con el ep. 30 ('¿Pagar a plazos sin intereses te sale gratis?'), retenido por la directiva 11 con la incidencia #14 abierta y sin resolver. La ficha dice que el e
 - `2026-11-29 18:46 UTC` **consejo** — Sesión semanal: 1. Operaciones confirma antes del 1 dic (martes) la conciliación de los 3 IDs de TikTok con episodio y lo registra. Sin conciliación no se asigna coste ni se renderiza el siguiente episodio.; 2. Operaciones y Marketing verifican hoy los 3 vídeos publicados: etiqueta de contenido generado con IA visi
 - `2026-11-28 22:20 UTC` **publicación** — Ep. 36: ¿Qué precio miras al comparar dos productos? · estado: sent_to_inbox
-- `2026-11-27 23:45 UTC` **publicación** — Ep. 35: ¿Cómo gana dinero una app que es gratis? · estado: sent_to_inbox
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
