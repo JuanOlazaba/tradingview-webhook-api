@@ -197,3 +197,4 @@
 {"t": "2026-12-02 13:15 UTC", "kind": "incidencia", "summary": "Ep. 39: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChcxgcSADsT3m4sb1kCUy'}"}
 {"t": "2026-12-02 15:46 UTC", "kind": "reanudación", "summary": "El episodio de hoy estaba pendiente; el comité diario lo retoma ahora."}
 {"t": "2026-12-02 15:46 UTC", "kind": "incidencia", "summary": "Ep. 39: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdACjKGQzBfQvQSEBPuk'}"}
+{"t": "2026-12-03 11:46 UTC", "kind": "incidencia", "summary": "Reunión Contenido y colchón de episodios: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChejhxXAE6FtmtzgM3vh5'}"}
