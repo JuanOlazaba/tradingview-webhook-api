@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-04 18:09 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-04 22:42 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -55,6 +55,7 @@ _Actualizado: 2026-12-04 18:09 UTC · se regenera en cada reunión_
 - [2026-11-28-ep035](minutes/2026-11-28-ep035.md)
 
 ## Actividad reciente
+- `2026-12-04 22:42 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChhVaz3NihLcGDB2jGm63, path: /v1/messages, type: authentication_error)
 - `2026-12-04 18:09 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011Chh8kfUVwsULPcZNRHfyy, path: /v1/messages, type: authentication_error)
 - `2026-12-04 18:09 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-03 20:18 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChfQkVRsE8FDfC8HdNfxW, path: /v1/messages, type: authentication_error)
@@ -74,7 +75,6 @@ _Actualizado: 2026-12-04 18:09 UTC · se regenera en cada reunión_
 - `2026-11-30 22:51 UTC` **acción** — decisión: Los eps. 31 y 34 requieren fuente verificable para los datos históricos antes de render. El ep. 35 no nombra apps ni empresas y su lenguaje sobre 'datos' pasa revisión escrita de Compliance. El ep. 26 dice 'puede' y no 'se cede' como regla general.
 - `2026-11-30 22:51 UTC` **acción** — decisión: No se reescriben los títulos publicados. Desde el próximo render, todo título se formula como pregunta de concepto, sin cifras ni verbos de promesa, y Marketing lo valida antes de programar. Los eps. 34 y 35 no se programan hasta cumplir sus condiciones.
 - `2026-11-30 22:51 UTC` **acción** — decisión: Los 3 vídeos publicados (ids 7703615955884100878, 7703655995985136910, 7703680683335519501) siguen NO VERIFICADOS hasta documentar en el registro, con captura y fecha, la etiqueta de contenido generado con IA y el aviso en la descripción. Operaciones verifica la etiqueta y Marketing añade el aviso donde falte, antes del 2 dic. Si la etiqueta no es verificable desde la cuenta, la verificación la hace el dueño (#12).
-- `2026-11-30 22:51 UTC` **publicación** — Ep. 37: ¿Quién garantizaba que una moneda valiera algo? · estado: sent_to_inbox
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
