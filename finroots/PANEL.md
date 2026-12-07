@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-06 22:28 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-07 23:02 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -41,6 +41,7 @@ _Actualizado: 2026-12-06 22:28 UTC · se regenera en cada reunión_
 | 24 | [Un café de 2 € suma 504 € al año. Ilustrativo.](episodes/ep024/script.txt) | en tus borradores de TikTok |
 
 ## Últimas reuniones
+- [2026-12-08-ep039](minutes/2026-12-08-ep039.md)
 - [2026-12-06-ep039](minutes/2026-12-06-ep039.md)
 - [2026-12-05-ep039](minutes/2026-12-05-ep039.md)
 - [2026-12-04-ep039](minutes/2026-12-04-ep039.md)
@@ -52,9 +53,10 @@ _Actualizado: 2026-12-06 22:28 UTC · se regenera en cada reunión_
 - [2026-11-30-ep037](minutes/2026-11-30-ep037.md)
 - [2026-11-30-2251-mejora-riesgos](minutes/2026-11-30-2251-mejora-riesgos.md)
 - [2026-11-29-ep037](minutes/2026-11-29-ep037.md)
-- [2026-11-29-consejo](minutes/2026-11-29-consejo.md)
 
 ## Actividad reciente
+- `2026-12-07 23:02 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChoCXmK7VwPibviYeohC1, path: /v1/messages, type: authentication_error)
+- `2026-12-07 23:02 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-06 22:28 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChmG74YTiSQeHzwMreQkY, path: /v1/messages, type: authentication_error)
 - `2026-12-05 22:27 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChjNE8JZkc4LhbTJNhptL, path: /v1/messages, type: authentication_error)
 - `2026-12-04 22:42 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChhVaz3NihLcGDB2jGm63, path: /v1/messages, type: authentication_error)
@@ -73,8 +75,6 @@ _Actualizado: 2026-12-06 22:28 UTC · se regenera en cada reunión_
 - `2026-11-30 22:51 UTC` **acción** — petición al dueño: Decisión sobre #12: verificación manual de la etiqueta de IA en los 3 vídeos
 - `2026-11-30 22:51 UTC` **acción** — backlog: Estudio: obtener fuente verificable para los datos históricos de los eps. 31 y 34 (1929) y enviarla a Compliance antes de cualquier render. Sin nombres reales de entidades en el ep. 35. Responsable: Estudio con Compliance.
 - `2026-11-30 22:51 UTC` **acción** — backlog: Marketing: revisar hoy las descripciones de los 3 vídeos, añadir el aviso breve donde falte y registrar captura y hora. Responsable: Marketing. Sin mencionar plantilla ni CTA.
-- `2026-11-30 22:51 UTC` **acción** — backlog: Operaciones: verificar en TikTok Studio la etiqueta de IA de los 3 vídeos y registrar captura y fecha antes del 2 dic. Responsable: Operaciones, con Marketing para el aviso en descripción. Medida: 3/3 documentados.
-- `2026-11-30 22:51 UTC` **acción** — decisión: Los eps. 31 y 34 requieren fuente verificable para los datos históricos antes de render. El ep. 35 no nombra apps ni empresas y su lenguaje sobre 'datos' pasa revisión escrita de Compliance. El ep. 26 dice 'puede' y no 'se cede' como regla general.
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
