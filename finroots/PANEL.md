@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-07 23:02 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-08 04:35 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -55,6 +55,7 @@ _Actualizado: 2026-12-07 23:02 UTC · se regenera en cada reunión_
 - [2026-11-29-ep037](minutes/2026-11-29-ep037.md)
 
 ## Actividad reciente
+- `2026-12-08 04:35 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChodvPieHEhi45UFsnsj3, path: /v1/messages, type: authentication_error)
 - `2026-12-07 23:02 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChoCXmK7VwPibviYeohC1, path: /v1/messages, type: authentication_error)
 - `2026-12-07 23:02 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-06 22:28 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChmG74YTiSQeHzwMreQkY, path: /v1/messages, type: authentication_error)
@@ -74,7 +75,6 @@ _Actualizado: 2026-12-07 23:02 UTC · se regenera en cada reunión_
 - `2026-11-30 22:51 UTC` **reunión** — Riesgos y cumplimiento: Los 3 vídeos publicados siguen NO VERIFICADOS en etiqueta de IA y aviso; Operaciones y Marketing los verifican y documentan antes del 2 dic. Los eps. 15, 17, 20, 23, 24, 25, 27, 28 y 30 siguen retenid
 - `2026-11-30 22:51 UTC` **acción** — petición al dueño: Decisión sobre #12: verificación manual de la etiqueta de IA en los 3 vídeos
 - `2026-11-30 22:51 UTC` **acción** — backlog: Estudio: obtener fuente verificable para los datos históricos de los eps. 31 y 34 (1929) y enviarla a Compliance antes de cualquier render. Sin nombres reales de entidades en el ep. 35. Responsable: Estudio con Compliance.
-- `2026-11-30 22:51 UTC` **acción** — backlog: Marketing: revisar hoy las descripciones de los 3 vídeos, añadir el aviso breve donde falte y registrar captura y hora. Responsable: Marketing. Sin mencionar plantilla ni CTA.
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
