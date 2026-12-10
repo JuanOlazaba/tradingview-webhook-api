@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-10 00:14 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-10 05:56 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -41,6 +41,7 @@ _Actualizado: 2026-12-10 00:14 UTC · se regenera en cada reunión_
 | 24 | [Un café de 2 € suma 504 € al año. Ilustrativo.](episodes/ep024/script.txt) | en tus borradores de TikTok |
 
 ## Últimas reuniones
+- [2026-12-10-ep039](minutes/2026-12-10-ep039.md)
 - [2026-12-10-0014-mejora-crecimiento](minutes/2026-12-10-0014-mejora-crecimiento.md)
 - [2026-12-09-ep039](minutes/2026-12-09-ep039.md)
 - [2026-12-08-ep039](minutes/2026-12-08-ep039.md)
@@ -52,9 +53,9 @@ _Actualizado: 2026-12-10 00:14 UTC · se regenera en cada reunión_
 - [2026-12-02-ep039](minutes/2026-12-02-ep039.md)
 - [2026-12-01-ep038](minutes/2026-12-01-ep038.md)
 - [2026-11-30-ep038-estudio](minutes/2026-11-30-ep038-estudio.md)
-- [2026-11-30-ep037](minutes/2026-11-30-ep037.md)
 
 ## Actividad reciente
+- `2026-12-10 05:56 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChsXfYWsy8z55W2L9oUsL, path: /v1/messages, type: authentication_error)
 - `2026-12-10 00:14 UTC` **incidencia** — Reunión Crecimiento en TikTok: 401 invalid x-api-key (request_id: req_011Chs5aLNDfXyjumJqjbTRy, path: /v1/messages, type: authentication_error)
 - `2026-12-09 01:26 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChqHJfxt3HryUamQaJH7W, path: /v1/messages, type: authentication_error)
 - `2026-12-08 04:35 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChodvPieHEhi45UFsnsj3, path: /v1/messages, type: authentication_error)
@@ -74,7 +75,6 @@ _Actualizado: 2026-12-10 00:14 UTC · se regenera en cada reunión_
 - `2026-12-02 13:15 UTC` **incidencia** — Ep. 39: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChcxgcSADsT3m4sb1kCUy'}
 - `2026-12-01 06:08 UTC` **publicación** — Ep. 38: ¿Por qué un billete vale lo que dice? · estado: sent_to_inbox
 - `2026-11-30 22:53 UTC` **episodio** — Ep. 38 escrito y aprobado por Compliance: ¿Por qué un billete vale lo que dice?
-- `2026-11-30 22:51 UTC` **reunión** — Riesgos y cumplimiento: Los 3 vídeos publicados siguen NO VERIFICADOS en etiqueta de IA y aviso; Operaciones y Marketing los verifican y documentan antes del 2 dic. Los eps. 15, 17, 20, 23, 24, 25, 27, 28 y 30 siguen retenid
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
