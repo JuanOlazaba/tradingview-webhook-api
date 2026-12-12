@@ -213,3 +213,4 @@
 {"t": "2026-12-10 00:14 UTC", "kind": "incidencia", "summary": "Reunión Crecimiento en TikTok: 401 invalid x-api-key (request_id: req_011Chs5aLNDfXyjumJqjbTRy, path: /v1/messages, type: authentication_error)"}
 {"t": "2026-12-10 05:56 UTC", "kind": "incidencia", "summary": "Ep. 39: 401 invalid x-api-key (request_id: req_011ChsXfYWsy8z55W2L9oUsL, path: /v1/messages, type: authentication_error)"}
 {"t": "2026-12-11 07:47 UTC", "kind": "incidencia", "summary": "Ep. 39: 401 invalid x-api-key (request_id: req_011ChuZy4TALYEAiVaMrzjoz, path: /v1/messages, type: authentication_error)"}
+{"t": "2026-12-12 02:37 UTC", "kind": "incidencia", "summary": "Reunión Producto y monetización: 401 invalid x-api-key (request_id: req_011Chw49kPncLGpASumgq8Vi, path: /v1/messages, type: authentication_error)"}
