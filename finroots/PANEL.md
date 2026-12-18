@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-18 20:00 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-18 23:04 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -41,6 +41,7 @@ _Actualizado: 2026-12-18 20:00 UTC · se regenera en cada reunión_
 | 24 | [Un café de 2 € suma 504 € al año. Ilustrativo.](episodes/ep024/script.txt) | en tus borradores de TikTok |
 
 ## Últimas reuniones
+- [2026-12-19-ep039](minutes/2026-12-19-ep039.md)
 - [2026-12-18-ep039](minutes/2026-12-18-ep039.md)
 - [2026-12-17-ep039](minutes/2026-12-17-ep039.md)
 - [2026-12-16-ep039](minutes/2026-12-16-ep039.md)
@@ -52,9 +53,10 @@ _Actualizado: 2026-12-18 20:00 UTC · se regenera en cada reunión_
 - [2026-12-12-0237-mejora-monetizacion](minutes/2026-12-12-0237-mejora-monetizacion.md)
 - [2026-12-11-ep039](minutes/2026-12-11-ep039.md)
 - [2026-12-10-ep039](minutes/2026-12-10-ep039.md)
-- [2026-12-10-0014-mejora-crecimiento](minutes/2026-12-10-0014-mejora-crecimiento.md)
 
 ## Actividad reciente
+- `2026-12-18 23:04 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiA2XvZeNExzMwQhqmFWo, path: /v1/messages, type: authentication_error)
+- `2026-12-18 23:04 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-18 20:00 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011Ci9nUyssE2NWYYA964kXY, path: /v1/messages, type: authentication_error)
 - `2026-12-18 15:52 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011Ci9TbTT1xUerbHWXMMLDu, path: /v1/messages, type: authentication_error)
 - `2026-12-18 15:52 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
@@ -73,8 +75,6 @@ _Actualizado: 2026-12-18 20:00 UTC · se regenera en cada reunión_
 - `2026-12-12 02:37 UTC` **incidencia** — Reunión Producto y monetización: 401 invalid x-api-key (request_id: req_011Chw49kPncLGpASumgq8Vi, path: /v1/messages, type: authentication_error)
 - `2026-12-11 07:47 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChuZy4TALYEAiVaMrzjoz, path: /v1/messages, type: authentication_error)
 - `2026-12-10 05:56 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChsXfYWsy8z55W2L9oUsL, path: /v1/messages, type: authentication_error)
-- `2026-12-10 00:14 UTC` **incidencia** — Reunión Crecimiento en TikTok: 401 invalid x-api-key (request_id: req_011Chs5aLNDfXyjumJqjbTRy, path: /v1/messages, type: authentication_error)
-- `2026-12-09 01:26 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011ChqHJfxt3HryUamQaJH7W, path: /v1/messages, type: authentication_error)
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
