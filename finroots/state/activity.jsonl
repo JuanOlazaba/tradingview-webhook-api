@@ -226,3 +226,5 @@
 {"t": "2026-12-17 19:55 UTC", "kind": "incidencia", "summary": "Ep. 39: 401 invalid x-api-key (request_id: req_011Ci7tNGMJajL5fzDPeMbK6, path: /v1/messages, type: authentication_error)"}
 {"t": "2026-12-17 23:02 UTC", "kind": "reanudación", "summary": "El episodio de hoy estaba pendiente; el comité diario lo retoma ahora."}
 {"t": "2026-12-17 23:02 UTC", "kind": "incidencia", "summary": "Ep. 39: 401 invalid x-api-key (request_id: req_011Ci88cnfiZQhLjLhwrKUDC, path: /v1/messages, type: authentication_error)"}
+{"t": "2026-12-18 15:52 UTC", "kind": "reanudación", "summary": "El episodio de hoy estaba pendiente; el comité diario lo retoma ahora."}
+{"t": "2026-12-18 15:52 UTC", "kind": "incidencia", "summary": "Ep. 39: 401 invalid x-api-key (request_id: req_011Ci9TbTT1xUerbHWXMMLDu, path: /v1/messages, type: authentication_error)"}
