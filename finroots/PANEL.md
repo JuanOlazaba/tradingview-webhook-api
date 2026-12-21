@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-21 19:14 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-21 22:44 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -55,6 +55,7 @@ _Actualizado: 2026-12-21 19:14 UTC · se regenera en cada reunión_
 - [2026-12-12-0237-mejora-monetizacion](minutes/2026-12-12-0237-mejora-monetizacion.md)
 
 ## Actividad reciente
+- `2026-12-21 22:44 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiFgT73F6mzFeqCXUkZDb, path: /v1/messages, type: authentication_error)
 - `2026-12-21 19:14 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiFQRp6d7QDEUft587HtB, path: /v1/messages, type: authentication_error)
 - `2026-12-21 19:14 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-20 22:47 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiDnqcTcavfFSLrzKK9xS, path: /v1/messages, type: authentication_error)
@@ -74,7 +75,6 @@ _Actualizado: 2026-12-21 19:14 UTC · se regenera en cada reunión_
 - `2026-12-16 22:45 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011Ci6DTzWS2kHeC5JoNQWz6, path: /v1/messages, type: authentication_error)
 - `2026-12-16 19:31 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011Ci5xiCGm78sue5Z5DanPb, path: /v1/messages, type: authentication_error)
 - `2026-12-16 19:31 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
-- `2026-12-16 07:27 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011Ci51UXGiLfFC1swDmvGpc, path: /v1/messages, type: authentication_error)
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
