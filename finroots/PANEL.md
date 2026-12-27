@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-27 19:58 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-27 23:30 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -41,6 +41,7 @@ _Actualizado: 2026-12-27 19:58 UTC · se regenera en cada reunión_
 | 24 | [Un café de 2 € suma 504 € al año. Ilustrativo.](episodes/ep024/script.txt) | en tus borradores de TikTok |
 
 ## Últimas reuniones
+- [2026-12-28-ep039](minutes/2026-12-28-ep039.md)
 - [2026-12-27-ep039](minutes/2026-12-27-ep039.md)
 - [2026-12-26-ep039](minutes/2026-12-26-ep039.md)
 - [2026-12-25-ep039](minutes/2026-12-25-ep039.md)
@@ -52,9 +53,10 @@ _Actualizado: 2026-12-27 19:58 UTC · se regenera en cada reunión_
 - [2026-12-19-ep039](minutes/2026-12-19-ep039.md)
 - [2026-12-18-ep039](minutes/2026-12-18-ep039.md)
 - [2026-12-17-ep039](minutes/2026-12-17-ep039.md)
-- [2026-12-16-ep039](minutes/2026-12-16-ep039.md)
 
 ## Actividad reciente
+- `2026-12-27 23:30 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiT6qhMwALci4A7GGz9EA, path: /v1/messages, type: authentication_error)
+- `2026-12-27 23:30 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-27 19:58 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiSpeNm58hqEBD7uvkswm, path: /v1/messages, type: authentication_error)
 - `2026-12-26 23:00 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiRAhbAcSKR9mifsneiLe, path: /v1/messages, type: authentication_error)
 - `2026-12-26 23:00 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
@@ -73,8 +75,6 @@ _Actualizado: 2026-12-27 19:58 UTC · se regenera en cada reunión_
 - `2026-12-23 16:45 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiJziY1BtXRocXiTaHCL6, path: /v1/messages, type: authentication_error)
 - `2026-12-23 16:45 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-22 23:57 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiHfpayycvcAc2M1PHs5p, path: /v1/messages, type: authentication_error)
-- `2026-12-22 23:57 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
-- `2026-12-22 21:01 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiHSRofKMgfUcQtsiEFDX, path: /v1/messages, type: authentication_error)
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
