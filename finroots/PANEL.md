@@ -1,5 +1,5 @@
 # Panel de Finroots
-_Actualizado: 2026-12-27 23:30 UTC · se regenera en cada reunión_
+_Actualizado: 2026-12-28 20:12 UTC · se regenera en cada reunión_
 
 ## Necesita tu sí
 - **Incidencia en el episodio 5** — [responder aquí](https://github.com/JuanOlazaba/tradingview-webhook-api/issues/17) · pedido por Operaciones el 2026-11-03 13:13 UTC
@@ -55,6 +55,8 @@ _Actualizado: 2026-12-27 23:30 UTC · se regenera en cada reunión_
 - [2026-12-17-ep039](minutes/2026-12-17-ep039.md)
 
 ## Actividad reciente
+- `2026-12-28 20:12 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiUjVoLs22Vn21YkKVuoj, path: /v1/messages, type: authentication_error)
+- `2026-12-28 20:12 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-27 23:30 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiT6qhMwALci4A7GGz9EA, path: /v1/messages, type: authentication_error)
 - `2026-12-27 23:30 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-27 19:58 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiSpeNm58hqEBD7uvkswm, path: /v1/messages, type: authentication_error)
@@ -73,8 +75,6 @@ _Actualizado: 2026-12-27 23:30 UTC · se regenera en cada reunión_
 - `2026-12-23 23:51 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
 - `2026-12-23 20:52 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiKKZK72EPieW8zahPmrX, path: /v1/messages, type: authentication_error)
 - `2026-12-23 16:45 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiJziY1BtXRocXiTaHCL6, path: /v1/messages, type: authentication_error)
-- `2026-12-23 16:45 UTC` **reanudación** — El episodio de hoy estaba pendiente; el comité diario lo retoma ahora.
-- `2026-12-22 23:57 UTC` **incidencia** — Ep. 39: 401 invalid x-api-key (request_id: req_011CiHfpayycvcAc2M1PHs5p, path: /v1/messages, type: authentication_error)
 
 ## Directivas del consejo
 _Sesión del 2026-11-29_
